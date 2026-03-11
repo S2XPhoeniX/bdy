@@ -1,7 +1,7 @@
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="Happy Birthday Srashti ", page_icon="🌹", layout="centered")
+st.set_page_config(page_title="Happy Birthday  ", page_icon="🌹", layout="centered")
 
 st.markdown("""
 <style>
@@ -162,7 +162,7 @@ body{{background:#060008;min-height:100vh;overflow-x:hidden;cursor:none;font-fam
       <span class="fp-badge">💫</span>
     </div>
   </div>
-  <div class="fp-name">Srashti</div>
+  <div class="fp-name">S</div>
   <div class="fp-tagline">today, the world celebrates you 🌸</div>
   <div style="position:relative;display:inline-block;">
     <span class="fp-heart-float" style="left:-35px;bottom:0;animation-duration:2.5s;animation-delay:0s;">💕</span>
@@ -186,7 +186,7 @@ body{{background:#060008;min-height:100vh;overflow-x:hidden;cursor:none;font-fam
   <div class="name-wrap">
     <div class="name-aura"></div>
     <span class="sp sp1">✨</span><span class="sp sp2">💫</span><span class="sp sp3">✨</span><span class="sp sp4">💫</span><span class="sp sp5">✨</span><span class="sp sp6">💫</span><span class="sp sp7">✨</span><span class="sp sp8">💫</span><span class="sp sp9">✨</span><span class="sp sp10">💫</span>
-    <div class="name-text">Srashti</div>
+    <div class="name-text">S</div>
   </div>
   <div class="name-rule"><div class="rl"></div><span class="ri">🌸</span><div class="rl r"></div></div>
   <div class="bday-caption">Happy Birthday, my beautiful </div>
